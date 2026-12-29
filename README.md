@@ -10,7 +10,7 @@
 <table>
 <tr><td nowrap><b>目的</b></td><td>前方の車に近づきすぎたとき、ぶつかる前に運転者へ知らせる</td></tr>
 <tr><td nowrap><b>体制</b></td><td>学生5名。自分はリーダー</td></tr>
-<tr><td nowrap><b>自分の担当</b></td><td>役割分担と進み具合のまとめ、開発環境の準備、Gitでの統合、評価ボードでの動作確認</td></tr>
+<tr><td nowrap><b>自分の担当</b></td><td>役割分担と進み具合のまとめ、開発環境の準備（2人で）、Gitでの統合、評価ボードでの動作確認</td></tr>
 <tr><td nowrap><b>技術</b></td><td>チームで使ったもの：TI TDA4VM、C、Python、SSD（物体検出）、GStreamer、Ubuntu、Git</td></tr>
 </table>
 
